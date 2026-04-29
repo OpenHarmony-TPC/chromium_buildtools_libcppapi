@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libc++abi",
+        "License": "Apache-2.0 WITH LLVM-exception;NCSA;MIT",
+        "License File": "LICENSE.TXT;LICENSE.TXT;LICENSE.TXT",
+        "Version Number": "83a852080747b9a362e8f9e361366b7a601f302c",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxxabi.git@83a852080747b9a362e8f9e361366b7a601f302c",
+        "Description": "第三方软件libc++abi，LLVM C++ ABI库"
+    }
+]
